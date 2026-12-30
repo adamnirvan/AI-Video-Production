@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.ui.dashboard-reveal.v1",
+  "name": "Dashboard Reveal",
+  "parameters": [
+    { "name": "baseRevealDuration", "type": "number", "default": 0.5, "min": 0.15, "max": 2, "units": "seconds", "description": "Time to reveal the base dashboard." },
+    { "name": "regionCount", "type": "integer", "default": 3, "min": 1, "max": 8, "units": "regions", "description": "Number of interface regions emphasized in sequence." },
+    { "name": "regionInterval", "type": "number", "default": 0.65, "min": 0.2, "max": 3, "units": "seconds", "description": "Delay between region emphasis starts." },
+    { "name": "emphasisOpacity", "type": "number", "default": 100, "min": 30, "max": 100, "units": "percent", "description": "Opacity of the highlighted region or overlay." },
+    { "name": "dimOpacity", "type": "number", "default": 70, "min": 20, "max": 100, "units": "percent", "description": "Optional opacity of non-active interface content." }
+  ]
+}

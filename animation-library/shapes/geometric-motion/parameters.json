@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.shapes.geometric-motion.v1",
+  "name": "Geometric Motion",
+  "parameters": [
+    { "name": "duration", "type": "number", "default": 0.8, "min": 0.2, "max": 4, "units": "seconds", "description": "Duration of one coordinated shape move." },
+    { "name": "elementCount", "type": "integer", "default": 3, "min": 1, "max": 12, "units": "elements", "description": "Number of independently visible geometric elements." },
+    { "name": "travelDistance", "type": "number", "default": 80, "min": 0, "max": 600, "units": "pixels", "description": "Maximum element displacement from its rest position." },
+    { "name": "rotation", "type": "number", "default": 12, "min": -180, "max": 180, "units": "degrees", "description": "Optional rotation change for a shape group." },
+    { "name": "scaleEnd", "type": "number", "default": 100, "min": 10, "max": 300, "units": "percent", "description": "Final scale relative to the authored size." }
+  ]
+}

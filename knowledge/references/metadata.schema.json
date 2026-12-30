@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-video-production.local/schemas/reference-metadata.schema.json",
+  "title": "AI Video Production reference metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["referenceId", "title", "status", "source", "media", "styleTags", "techniqueTags", "useCases"],
+  "properties": {
+    "referenceId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Unique folder-safe ID for this reference." },
+    "title": { "type": "string", "minLength": 1 },
+    "status": { "type": "string", "enum": ["template", "ready-for-analysis", "analyzed", "needs-review"] },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["locationType", "path", "url", "creator", "attribution", "licenseOrPermission"],
+      "properties": {
+        "locationType": { "type": "string", "enum": ["workspace-relative", "project-relative", "external", "unset"] },
+        "path": { "type": ["string", "null"], "description": "Path interpreted using locationType; never copied implicitly." },
+        "url": { "type": ["string", "null"], "format": "uri" },
+        "creator": { "type": ["string", "null"] },
+        "attribution": { "type": ["string", "null"] },
+        "licenseOrPermission": { "type": ["string", "null"] }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["durationSeconds", "frameRate", "width", "height", "audioPresent"],
+      "properties": {
+        "durationSeconds": { "type": ["number", "null"], "minimum": 0 },
+        "frameRate": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+        "width": { "type": ["integer", "null"], "minimum": 1 },
+        "height": { "type": ["integer", "null"], "minimum": 1 },
+        "audioPresent": { "type": ["boolean", "null"] }
+      }
+    },
+    "styleTags": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+    "techniqueTags": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+    "useCases": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+    "notes": { "type": "string" }
+  }
+}

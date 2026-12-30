@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.transitions.shape-wipe.v1",
+  "name": "Shape Wipe",
+  "parameters": [
+    { "name": "duration", "type": "number", "default": 0.65, "min": 0.2, "max": 2.5, "units": "seconds", "description": "Time for the matte to reveal the scene." },
+    { "name": "shapeType", "type": "string", "default": "circle", "options": ["circle", "rectangle", "diagonal", "custom-path"], "units": "enum", "description": "General geometry used as the reveal matte." },
+    { "name": "direction", "type": "string", "default": "center-out", "options": ["center-out", "left-to-right", "right-to-left", "top-to-bottom", "bottom-to-top"], "units": "enum", "description": "Direction of shape coverage." },
+    { "name": "edgeSoftness", "type": "number", "default": 0, "min": 0, "max": 40, "units": "pixels", "description": "Optional feather/softness on the reveal edge." },
+    { "name": "overscan", "type": "number", "default": 5, "min": 0, "max": 25, "units": "percent", "description": "Extra coverage beyond the frame to prevent corner gaps." }
+  ]
+}

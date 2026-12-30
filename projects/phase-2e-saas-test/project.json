@@ -1,0 +1,16 @@
+{
+  "projectId": "01a2bdb4-b76a-70b2-abd5-bf9693fbfbc2",
+  "projectName": "Phase 2E SaaS Integration Test",
+  "description": "15-second fictional business finance dashboard advertisement for testing the workspace Skills, style system, animation library, and After Effects MCP integration.",
+  "primaryAep": "after-effects/saas-test.aep",
+  "visualStyle": "clean-saas",
+  "status": "review",
+  "directories": {
+    "assets": "assets",
+    "references": "references",
+    "renders": "renders",
+    "previews": "previews",
+    "reports": "reports"
+  },
+  "references": []
+}

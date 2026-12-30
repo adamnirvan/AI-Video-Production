@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.ui.carousel.v1",
+  "name": "Carousel",
+  "parameters": [
+    { "name": "panelCount", "type": "integer", "default": 3, "min": 2, "max": 8, "units": "panels", "description": "Number of panels in the authored sequence." },
+    { "name": "orientation", "type": "string", "default": "horizontal", "options": ["horizontal", "vertical"], "units": "enum", "description": "Direction of the panel track." },
+    { "name": "stepDistance", "type": "number", "default": 900, "min": 100, "max": 5000, "units": "pixels", "description": "Distance between adjacent panel positions." },
+    { "name": "moveDuration", "type": "number", "default": 0.45, "min": 0.15, "max": 1.5, "units": "seconds", "description": "Travel time from one panel to the next." },
+    { "name": "holdDuration", "type": "number", "default": 1.4, "min": 0.3, "max": 8, "units": "seconds", "description": "Readable hold at each active panel." }
+  ]
+}

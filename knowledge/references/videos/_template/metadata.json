@@ -1,0 +1,24 @@
+{
+  "referenceId": "template",
+  "title": "TEMPLATE ONLY — no analyzed video",
+  "status": "template",
+  "source": {
+    "locationType": "unset",
+    "path": null,
+    "url": null,
+    "creator": null,
+    "attribution": null,
+    "licenseOrPermission": null
+  },
+  "media": {
+    "durationSeconds": null,
+    "frameRate": null,
+    "width": null,
+    "height": null,
+    "audioPresent": null
+  },
+  "styleTags": [],
+  "techniqueTags": [],
+  "useCases": [],
+  "notes": "Copy this directory for a user-provided reference. Replace template values only with verified information."
+}

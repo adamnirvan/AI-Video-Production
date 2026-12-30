@@ -1,0 +1,12 @@
+{
+  "presetId": "ae.anim.camera.parallax.v1",
+  "name": "Parallax",
+  "parameters": [
+    { "name": "duration", "type": "number", "default": 3, "min": 0.5, "max": 12, "units": "seconds", "description": "Duration of the shared camera move." },
+    { "name": "cameraTravel", "type": "number", "default": 100, "min": 0, "max": 1200, "units": "pixels-or-comp-units", "description": "Base travel amount before per-plane depth factor." },
+    { "name": "foregroundFactor", "type": "number", "default": 1, "min": 0, "max": 2, "units": "multiplier", "description": "Relative travel multiplier for foreground plane." },
+    { "name": "subjectFactor", "type": "number", "default": 0.55, "min": 0, "max": 2, "units": "multiplier", "description": "Relative travel multiplier for subject plane." },
+    { "name": "backgroundFactor", "type": "number", "default": 0.2, "min": 0, "max": 2, "units": "multiplier", "description": "Relative travel multiplier for background plane." },
+    { "name": "overscan", "type": "number", "default": 10, "min": 0, "max": 40, "units": "percent", "description": "Extra source coverage beyond frame edges for motion." }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.typography.kinetic-type.v1",
+  "name": "Kinetic Type",
+  "parameters": [
+    { "name": "beatInterval", "type": "number", "default": 0.45, "min": 0.15, "max": 2.0, "units": "seconds", "description": "Typical spacing between authored emphasis beats." },
+    { "name": "emphasisScale", "type": "number", "default": 108, "min": 100, "max": 140, "units": "percent", "description": "Scale of the emphasized phrase relative to rest." },
+    { "name": "travelDistance", "type": "number", "default": 48, "min": 0, "max": 400, "units": "pixels", "description": "Maximum positional change on a beat." },
+    { "name": "settleDuration", "type": "number", "default": 0.22, "min": 0.08, "max": 0.8, "units": "seconds", "description": "Time for an accent to settle into its readable state." },
+    { "name": "rotationLimit", "type": "number", "default": 3, "min": 0, "max": 15, "units": "degrees", "description": "Maximum optional rotation from the resting angle." }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "projectId": "f7a552d4-bc34-486b-934b-be3fb29470c3",
+  "projectName": "Animation Engine Fixture",
+  "description": "Disposable After Effects project for validating the reusable animation engine.",
+  "primaryAep": "animation-engine-fixture.aep",
+  "visualStyle": null,
+  "status": "in_progress",
+  "directories": {
+    "assets": "assets",
+    "references": "references",
+    "renders": "renders/final",
+    "previews": "renders/previews",
+    "reports": "reports"
+  },
+  "references": []
+}

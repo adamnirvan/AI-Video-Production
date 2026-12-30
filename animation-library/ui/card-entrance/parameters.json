@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.ui.card-entrance.v1",
+  "name": "Card Entrance",
+  "parameters": [
+    { "name": "duration", "type": "number", "default": 0.45, "min": 0.15, "max": 1.5, "units": "seconds", "description": "Time for one card to settle." },
+    { "name": "offsetX", "type": "number", "default": 0, "min": -300, "max": 300, "units": "pixels", "description": "Horizontal starting offset from final position." },
+    { "name": "offsetY", "type": "number", "default": 28, "min": -300, "max": 300, "units": "pixels", "description": "Vertical starting offset from final position." },
+    { "name": "startOpacity", "type": "number", "default": 0, "min": 0, "max": 100, "units": "percent", "description": "Opacity before the entrance begins." },
+    { "name": "stagger", "type": "number", "default": 0.08, "min": 0, "max": 0.5, "units": "seconds", "description": "Delay between related card entrances." }
+  ]
+}

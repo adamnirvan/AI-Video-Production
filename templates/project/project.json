@@ -1,0 +1,16 @@
+{
+  "projectId": "00000000-0000-4000-8000-000000000000",
+  "projectName": "Example Video Project",
+  "description": "Replace with the purpose, audience, and intended deliverable.",
+  "primaryAep": "after-effects/Example Video Project.aep",
+  "visualStyle": null,
+  "status": "planning",
+  "directories": {
+    "assets": "assets",
+    "references": "references",
+    "renders": "renders/final",
+    "previews": "renders/previews",
+    "reports": "reports"
+  },
+  "references": []
+}

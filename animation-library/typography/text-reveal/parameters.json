@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.typography.text-reveal.v1",
+  "name": "Text Reveal",
+  "parameters": [
+    { "name": "duration", "type": "number", "default": 0.5, "min": 0.15, "max": 2.0, "units": "seconds", "description": "Time from hidden to fully revealed." },
+    { "name": "direction", "type": "string", "default": "left-to-right", "options": ["left-to-right", "right-to-left", "bottom-to-top", "top-to-bottom"], "units": "enum", "description": "Direction the reveal edge travels." },
+    { "name": "travelDistance", "type": "number", "default": 32, "min": 0, "max": 300, "units": "pixels", "description": "Optional positional travel during reveal." },
+    { "name": "startOpacity", "type": "number", "default": 0, "min": 0, "max": 100, "units": "percent", "description": "Opacity at the start of the reveal." },
+    { "name": "holdAfter", "type": "number", "default": 1.5, "min": 0, "max": 10, "units": "seconds", "description": "Readable hold after the reveal completes." }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.typography.character-stagger.v1",
+  "name": "Character Stagger",
+  "parameters": [
+    { "name": "duration", "type": "number", "default": 0.65, "min": 0.2, "max": 2.5, "units": "seconds", "description": "Time for the selector to traverse the text." },
+    { "name": "basedOn", "type": "string", "default": "characters", "options": ["characters", "characters-excluding-spaces", "words", "lines"], "units": "enum", "description": "Range Selector unit used for sequence order." },
+    { "name": "positionOffset", "type": "number", "default": 18, "min": 0, "max": 120, "units": "pixels", "description": "Per-character starting offset along the selected axis." },
+    { "name": "opacityStart", "type": "number", "default": 0, "min": 0, "max": 100, "units": "percent", "description": "Opacity of characters before they resolve." },
+    { "name": "selectorShape", "type": "string", "default": "smooth", "options": ["square", "ramp-up", "ramp-down", "triangle", "round", "smooth"], "units": "enum", "description": "Range Selector shape controlling transition between characters." }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.transitions.zoom.v1",
+  "name": "Zoom Transition",
+  "parameters": [
+    { "name": "duration", "type": "number", "default": 0.6, "min": 0.15, "max": 2.0, "units": "seconds", "description": "Time for scale change." },
+    { "name": "startScale", "type": "number", "default": 85, "min": 10, "max": 300, "units": "percent", "description": "Initial scale of the entering group." },
+    { "name": "endScale", "type": "number", "default": 100, "min": 10, "max": 300, "units": "percent", "description": "Final scale of the entering group." },
+    { "name": "focalX", "type": "number", "default": 50, "min": 0, "max": 100, "units": "comp-width-percent", "description": "Horizontal focal point to keep visually stable." },
+    { "name": "focalY", "type": "number", "default": 50, "min": 0, "max": 100, "units": "comp-height-percent", "description": "Vertical focal point to keep visually stable." }
+  ]
+}

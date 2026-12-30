@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.camera.push-in.v1",
+  "name": "Push-In",
+  "parameters": [
+    { "name": "duration", "type": "number", "default": 2, "min": 0.4, "max": 10, "units": "seconds", "description": "Time from starting to tighter framing." },
+    { "name": "scaleEnd", "type": "number", "default": 108, "min": 100, "max": 180, "units": "percent", "description": "2D scale at the end of the move; ignored for true camera mode." },
+    { "name": "cameraTravel", "type": "number", "default": 120, "min": 0, "max": 2000, "units": "pixels-or-comp-units", "description": "Optional camera/null travel amount for a 3D setup." },
+    { "name": "focalX", "type": "number", "default": 50, "min": 0, "max": 100, "units": "comp-width-percent", "description": "Horizontal composition point to preserve." },
+    { "name": "focalY", "type": "number", "default": 50, "min": 0, "max": 100, "units": "comp-height-percent", "description": "Vertical composition point to preserve." }
+  ]
+}

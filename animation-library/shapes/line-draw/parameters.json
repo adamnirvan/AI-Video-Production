@@ -1,0 +1,11 @@
+{
+  "presetId": "ae.anim.shapes.line-draw.v1",
+  "name": "Line Draw",
+  "parameters": [
+    { "name": "duration", "type": "number", "default": 0.7, "min": 0.15, "max": 3, "units": "seconds", "description": "Time to reveal the full path." },
+    { "name": "direction", "type": "string", "default": "path-order", "options": ["path-order", "reverse"], "units": "enum", "description": "Whether the path draws in its authored or reverse direction." },
+    { "name": "strokeWidth", "type": "number", "default": 4, "min": 1, "max": 40, "units": "pixels", "description": "Nominal visible stroke width." },
+    { "name": "endHold", "type": "number", "default": 1, "min": 0, "max": 10, "units": "seconds", "description": "Time the completed line remains visible." },
+    { "name": "easing", "type": "string", "default": "ease-out", "options": ["linear", "ease-out"], "units": "enum", "description": "Interpolation for Trim Paths progress." }
+  ]
+}
